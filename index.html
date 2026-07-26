@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>シンプルタイマー</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1 class="title">タイマー</h1>
+
+    <div class="display" id="display">00:00</div>
+
+    <form class="inputs" id="inputs" autocomplete="off">
+      <label>
+        分
+        <input type="number" id="minutes" min="0" max="999" value="5" inputmode="numeric">
+      </label>
+      <label>
+        秒
+        <input type="number" id="seconds" min="0" max="59" value="0" inputmode="numeric">
+      </label>
+    </form>
+
+    <div class="presets">
+      <button type="button" class="preset" data-min="1">1分</button>
+      <button type="button" class="preset" data-min="3">3分</button>
+      <button type="button" class="preset" data-min="5">5分</button>
+      <button type="button" class="preset" data-min="10">10分</button>
+    </div>
+
+    <div class="controls">
+      <button type="button" id="startBtn" class="btn btn-primary">スタート</button>
+      <button type="button" id="pauseBtn" class="btn" disabled>一時停止</button>
+      <button type="button" id="resetBtn" class="btn">リセット</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
